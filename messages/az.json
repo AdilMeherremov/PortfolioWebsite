@@ -1,0 +1,18 @@
+{
+  "hero": {
+    "ContactMe": "Mənimlə əlaqə saxlayın",
+    "DownloadCV": "CV-mi yüklə",
+    "title": "Salam, mən"
+  },
+  "home": {
+    "AboutMeContext": "Mən 3 ildən çox frontend inkişafında və 6 aydan çox backend sistemlərində təcrübəyə malik Fullstack Developer-əm. Kod yazmağa və mürəkkəb problemləri həll etməyə olan həvəsim uşaqlığıma gedib çıxır, bu da məni maraqlı saxlamağa və daim yeni texnologiyaları qəbul etməyə sövq edir.",
+    "AboutMeTitle": "Mənim haqqımda",
+    "HaveAProjectInMind": "Bir layihəniz varmı? Mənimlə əlaqə saxlayın:",
+    "MyProjects": "Mənim layihələrim",
+    "ProjBlogman": "Tamamilə responsive Nextjs ilə hazırlanmış blog platforması",
+    "ProjFirebase": "Firebase ilə təmin olunmuş responsive web tətbiqi, React istifadə edilərək düzəldilmişdir",
+    "Slogan": "Sizin idealarınızı Fullstack web səhifələrinə çevirirəm.",
+    "TechStack": "Mənim texnologiya yığınım",
+    "TechTools": "Alətlər"
+  }
+}

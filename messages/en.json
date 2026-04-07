@@ -1,0 +1,18 @@
+{
+  "hero": {
+    "ContactMe": "Contact me",
+    "DownloadCV": "Download my CV",
+    "title": "Hello, i'm"
+  },
+  "home": {
+    "AboutMeContext": "I am a Fullstack Developer with over 3 years of experience in frontend development and 6 months in backend systems. My passion for coding and solving complex challenges dates back to my childhood, driving me to stay curious and constantly embrace new technologies.",
+    "AboutMeTitle": "About me",
+    "HaveAProjectInMind": "Have a project in mind? contact me:",
+    "MyProjects": "My projects",
+    "ProjBlogman": "A fully responsive blogging platform Developed using Nextjs",
+    "ProjFirebase": "A fully responsive web app with Firebase authentification developed using React",
+    "Slogan": "Turning your visions into scalable fullstack web applications.",
+    "TechStack": "My tech stack",
+    "TechTools": "Tools"
+  }
+}
