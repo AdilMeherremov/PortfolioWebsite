@@ -1,6 +1,11 @@
 'use client'
 
+import ProfilePic from '@/assets/PortfolioSeklim.jpg'
+import { ArrowBigDown } from 'lucide-react'
+import { useEffect, useState } from 'react'
+import { useTranslations } from 'next-intl'
 import { motion } from 'motion/react'
+import Link from 'next/link'
 import {
     Button
 } from '@/components/ui/button'
@@ -9,11 +14,6 @@ import {
     AvatarFallback,
     AvatarImage
 } from '@/components/ui/avatar'
-import ProfilePic from '@/assets/PortfolioSeklim.jpg'
-import Link from 'next/link'
-import { ArrowBigDown } from 'lucide-react'
-import { useEffect, useState } from 'react'
-import { useTranslations } from 'next-intl'
 
 function HeroComponent() {
 
@@ -59,20 +59,15 @@ function HeroComponent() {
                             initial={{ opacity: 0 }}
                             animate={{ opacity: 100 }}
                             className="flex w-[90%] mt-5 justify-evenly">
-                            <Link
-                                href={'/PortfolioCV.pdf'}
-                                download={'AdilMaharramovCV'}
-                                className='cursor-pointer'>
-                                <Button className="p-5 bg-gray-200 text-black dark:bg-white">
+                            <Link href={'/PortfolioCV.pdf'} download={'AdilMaharramovCV'}>
+                                <Button className="p-5 cursor-pointer bg-gray-200 text-black dark:bg-white">
                                     {translation('DownloadCV')} <ArrowBigDown />
                                 </Button>
                             </Link>
 
-                            <Link
-                                href={'#contactMe'}
-                                className='cursor-pointer'>
+                            <Link href={'#contactMe'}>
                                 <Button
-                                    className="p-5 bg-gray-200 text-black dark:bg-white">
+                                    className="p-5 cursor-pointer bg-gray-200 text-black dark:bg-white">
                                     {translation('ContactMe')}
                                 </Button>
                             </Link>

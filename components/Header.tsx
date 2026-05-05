@@ -1,12 +1,13 @@
 'use client'
 
+import GithubLight from '@/assets/icons/GithubLight.png'
+import GithubDark from '@/assets/icons/GithubDark.png'
+import LocaleSwitcher from "./LocaleSwitcher"
+import { useEffect, useState } from "react"
 import { Moon, Sun } from "lucide-react"
 import { useTheme } from "next-themes"
+import Image from "next/image"
 import Link from "next/link"
-import GithubDark from '@/assets/GithubDark.png'
-import GithubLight from '@/assets/GithubLight.png'
-import { useEffect, useState } from "react"
-import LocaleSwitcher from "./LocaleSwitcher"
 
 function Header() {
 
@@ -28,8 +29,8 @@ function Header() {
     return (
         <header
             className="sticky flex w-full h-[8vh] top-0 justify-end items-center gap-x-5 px-3 backdrop-blur-2xl z-99999">
-            
-            <LocaleSwitcher/>
+
+            <LocaleSwitcher />
 
             {showThemeIcon ?
                 <button onClick={ToggleTheme} >
@@ -37,7 +38,11 @@ function Header() {
                 </button> : null}
             {showThemeIcon ?
                 <Link href={'https://github.com/AdilMeherremov'} >
-                    <img width="38" src={theme.theme == 'light' ? GithubLight.src : GithubDark.src} />
+                    <Image
+                        width={38}
+                        height={38}
+                        alt="GithubIcon"
+                        src={theme.theme == 'light' ? GithubLight.src : GithubDark.src} />
                 </Link> : null}
         </header>
     )

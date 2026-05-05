@@ -29,9 +29,9 @@ function LocaleSwitcher() {
   return (
     <DropdownMenu>
                 <DropdownMenuTrigger asChild>
-                    <div className="flex p-2 rounded-lg gap-x-2 cursor-pointer bg-gray-200 dark:bg-gray-700">
+                    <div className="flex p-2 rounded-lg gap-x-2 cursor-pointer bg-gray-200">
                         <span className={`fi ${currentFlag}`}></span>
-                        <ChevronDown className="size-5 text-black dark:text-white" />
+                        <ChevronDown className="size-5 text-black" />
                     </div>
                 </DropdownMenuTrigger>
 

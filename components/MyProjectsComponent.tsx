@@ -1,14 +1,15 @@
 'use client'
 
+import ChitchatDesktopSS from '@/assets/ChitchatDesktopSS.png'
+import BlogmanDesktopSS from '@/assets/BlogmanDesktopSS.png'
+import ChitchatSS from '@/assets/ChitchatSS.png'
+import BlogmanSS from '@/assets/BlogmanSS.jpg'
+import { useTranslations } from 'next-intl'
+import { useEffect, useState } from 'react'
 import { LinkIcon } from 'lucide-react'
 import { motion } from 'motion/react'
+import Image from 'next/image'
 import Link from 'next/link'
-import BlogmanSS from '@/assets/BlogmanSS.jpg'
-import FirebaseAuthSS from '@/assets/FirebaseAuthSS.jpg'
-import { useEffect, useState } from 'react'
-import BlogmanDesktopSS from '@/assets/BlogmanDesktopSS.png'
-import FirebaseAuthDesktopSS from '@/assets/FirebaseAuthDesktopSS.png'
-import { useTranslations } from 'next-intl'
 
 function MyProjectsComponent() {
 
@@ -37,9 +38,11 @@ function MyProjectsComponent() {
                             {translate('ProjBlogman')}
                             <LinkIcon className="size-5" />
                         </Link>
-                        <img
+                        <Image
+                            width={800}
+                            height={800}
                             src={BlogmanDesktopSS.src}
-                            alt="Blogman"
+                            alt="Project-Blogman"
                             className='rounded-lg' />
                     </motion.div>
 
@@ -48,15 +51,17 @@ function MyProjectsComponent() {
                         whileInView={{ opacity: 100, y: 0 }}
                         className='flex flex-col w-[50%] justify-center items-center rounded-lg p-3 shadow-xl bg-gray-200'>
                         <Link
-                            href={'https://github.com/AdilMeherremov/Firebase-Authentification-React'}
+                            href={'https://github.com/AdilMeherremov/ChitChat'}
                             target="_blank"
                             className='flex gap-x-5 m-3 underline dark:text-black'>
-                            {translate('ProjFirebase')}
+                            {translate('ProjChitchat')}
                             <LinkIcon className="size-5" />
                         </Link>
-                        <img
-                            src={FirebaseAuthDesktopSS.src}
-                            alt="Blogman"
+                        <Image
+                            width={800}
+                            height={800}
+                            src={ChitchatDesktopSS.src}
+                            alt="Project-Chitchat"
                             className='rounded-lg' />
                     </motion.div>
                 </div>
@@ -75,7 +80,9 @@ function MyProjectsComponent() {
                             <LinkIcon className="size-6" />
                         </div>
 
-                        <img
+                        <Image
+                            width={400}
+                            height={400}
                             className="rounded-sm shadow-xl"
                             src={BlogmanSS.src}
                             alt="Blogman" />
@@ -87,15 +94,17 @@ function MyProjectsComponent() {
                         transition={{ delay: .10 }}
                         className="flex flex-col w-[90%] p-3 gap-y-5 items-center rounded-2xl bg-gray-200 dark:dark:bg-gray-800">
                         <div className="flex items-center justify-evenly underline dark:text-white">
-                            <Link href={'https://github.com/AdilMeherremov/Firebase-Authentification-React'} target="_blank">
-                                {translate('ProjFirebase')}
+                            <Link href={'https://github.com/AdilMeherremov/ChitChat'} target="_blank">
+                                {translate('ProjChitchat')}
                             </Link>
                             <LinkIcon className="size-8" />
                         </div>
 
-                        <img
+                        <Image
+                            width={400}
+                            height={400}
                             className="rounded-sm shadow-xl"
-                            src={FirebaseAuthSS.src}
+                            src={ChitchatSS.src}
                             alt="Blogman" />
                     </motion.div>
                 </div>}
